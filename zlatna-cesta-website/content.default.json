@@ -1,0 +1,342 @@
+{
+ "settings": {
+  "phone": "+381 60 301 1560",
+  "whatsapp": "+381 60 301 1560",
+  "instagram": "https://www.instagram.com/zlatnacesta/",
+  "website": "https://zlatna-cesta.rs",
+  "logo": "",
+  "title": "Zlatna Cesta",
+  "description": "Delivery recruitment and consulting firm in Serbia. Courier jobs with Wolt and Glovo, and staff for employers."
+ },
+ "sections": {
+  "work": true,
+  "reels": true,
+  "offer": true,
+  "start": true,
+  "apply": true
+ },
+ "text": {
+  "n2": {
+   "en": "Services and jobs",
+   "sr": "Usluge i poslovi"
+  },
+  "n1": {
+   "en": "Why delivery",
+   "sr": "Zašto dostava"
+  },
+  "n3": {
+   "en": "How we hire",
+   "sr": "Kako zapošljavamo"
+  },
+  "n4": {
+   "en": "Contact",
+   "sr": "Kontakt"
+  },
+  "h1": {
+   "en": "We recruit delivery couriers for Serbia",
+   "sr": "Zapošljavamo dostavljače u Srbiji"
+  },
+  "sub": {
+   "en": "Zlatna Cesta is a delivery recruitment and consulting firm. We help people find courier work with Wolt and Glovo, and help employers find staff.",
+   "sr": "Zlatna Cesta je agencija za zapošljavanje i konsalting u dostavi. Pomažemo ljudima da nađu posao dostavljača uz Wolt i Glovo, a poslodavcima da nađu radnike."
+  },
+  "call": {
+   "en": "Call",
+   "sr": "Pozovi"
+  },
+  "h2": {
+   "en": "See jobs",
+   "sr": "Pogledaj poslove"
+  },
+  "v0": {
+   "en": "What we do",
+   "sr": "Čime se bavimo"
+  },
+  "v1": {
+   "en": "Recruitment",
+   "sr": "Zapošljavanje"
+  },
+  "v1p": {
+   "en": "We interview candidates and match them with open jobs, with delivery work as our main field.",
+   "sr": "Razgovaramo sa kandidatima i povezujemo ih sa slobodnim poslovima, a dostava je naša glavna oblast."
+  },
+  "v2": {
+   "en": "Consulting",
+   "sr": "Konsalting"
+  },
+  "v2p": {
+   "en": "We advise couriers on platforms, contracts and documents, so they know what they are agreeing to.",
+   "sr": "Savetujemo dostavljače o platformama, ugovorima i dokumentima, da znaju na šta pristaju."
+  },
+  "v3": {
+   "en": "Staff for employers",
+   "sr": "Radnici za poslodavce"
+  },
+  "v3p": {
+   "en": "Tell us the role, city and number of people you need, and we look for candidates.",
+   "sr": "Reci nam koji posao, grad i koliko ljudi ti treba, a mi tražimo kandidate."
+  },
+  "j0": {
+   "en": "Jobs we recruit for",
+   "sr": "Poslovi za koje zapošljavamo"
+  },
+  "j0p": {
+   "en": "Openings change. Contact us to hear what is available now.",
+   "sr": "Slobodna mesta se menjaju. Javi nam se da čuješ šta je trenutno dostupno."
+  },
+  "o0": {
+   "en": "Why work in delivery",
+   "sr": "Zašto raditi u dostavi"
+  },
+  "o1": {
+   "en": "Flexible hours",
+   "sr": "Fleksibilno vreme"
+  },
+  "o1p": {
+   "en": "Many couriers fit work around family or study. Tell us which hours you can work and we discuss what is open.",
+   "sr": "Mnogi dostavljači usklade posao sa porodicom ili studijama. Reci nam kada možeš da radiš i razgovaramo o slobodnim mestima."
+  },
+  "o2": {
+   "en": "Excellent earnings",
+   "sr": "Odlična zarada"
+  },
+  "o2p": {
+   "en": "Ask our recruiter for current pay in your city. We explain how it is calculated before you decide.",
+   "sr": "Pitaj našeg regrutera za aktuelnu zaradu u tvom gradu. Objasnićemo kako se obračunava pre nego što odlučiš."
+  },
+  "o3": {
+   "en": "Bonuses",
+   "sr": "Bonusi"
+  },
+  "o3p": {
+   "en": "Extra pay on top of regular earnings. Ask which bonuses apply to the job.",
+   "sr": "Dodatak na redovnu zaradu. Pitaj koji bonusi važe za posao."
+  },
+  "o4": {
+   "en": "Tips",
+   "sr": "Bakšiš"
+  },
+  "o4p": {
+   "en": "Customers can tip for good service.",
+   "sr": "Kupci mogu da ostave bakšiš za dobru uslugu."
+  },
+  "s0": {
+   "en": "From application to first working day",
+   "sr": "Od prijave do prvog radnog dana"
+  },
+  "s1": {
+   "en": "Apply",
+   "sr": "Prijavi se"
+  },
+  "s1p": {
+   "en": "Call us, or send your name, city and the job you want.",
+   "sr": "Pozovi nas ili pošalji ime, grad i posao koji želiš."
+  },
+  "s2": {
+   "en": "Interview and terms",
+   "sr": "Razgovor i uslovi"
+  },
+  "s2p": {
+   "en": "We talk through your experience, pay, contract and paperwork. You read everything before signing.",
+   "sr": "Razgovaramo o iskustvu, zaradi, ugovoru i papirima. Sve pročitaš pre potpisivanja."
+  },
+  "s3": {
+   "en": "Start work",
+   "sr": "Počni da radiš"
+  },
+  "s3p": {
+   "en": "With the contract signed and your documents in order, you begin the job.",
+   "sr": "Kada je ugovor potpisan i dokumenta su spremna, počinješ da radiš."
+  },
+  "q0": {
+   "en": "Good questions to ask our recruiter",
+   "sr": "Dobra pitanja za našeg regrutera"
+  },
+  "a0": {
+   "en": "Talk to a recruiter",
+   "sr": "Razgovaraj sa regruterom"
+  },
+  "a0p": {
+   "en": "Looking for work or looking for staff, calling is quickest. If you'd rather write, fill in the form and we'll prepare a WhatsApp message for you to send.",
+   "sr": "Tražiš posao ili radnike? Najbrže je da pozoveš. Ako radije pišeš, popuni formu i pripremićemo WhatsApp poruku koju šalješ."
+  },
+  "f1": {
+   "en": "Your name",
+   "sr": "Ime i prezime"
+  },
+  "f2": {
+   "en": "City",
+   "sr": "Grad"
+  },
+  "f3": {
+   "en": "I am",
+   "sr": "Ja sam"
+  },
+  "f4": {
+   "en": "Job",
+   "sr": "Posao"
+  },
+  "f5": {
+   "en": "Write my message",
+   "sr": "Napiši moju poruku"
+  },
+  "f6": {
+   "en": "Your message",
+   "sr": "Tvoja poruka"
+  },
+  "f7": {
+   "en": "Open in WhatsApp",
+   "sr": "Otvori WhatsApp"
+  },
+  "f8": {
+   "en": "Copy text",
+   "sr": "Kopiraj tekst"
+  },
+  "ft": {
+   "en": "Established 2021. Wolt and Glovo are trademarks of their owners. Design draft, not yet the official website.",
+   "sr": "Osnovano 2021. Wolt i Glovo su žigovi svojih vlasnika. Predlog dizajna, još nije zvanični sajt."
+  },
+  "r0": {
+   "en": "Most watched on Instagram",
+   "sr": "Najgledanije na Instagramu"
+  },
+  "r0p": {
+   "en": "Seminars, team news and delivery jobs from @zlatnacesta. View counts are from December 2026.",
+   "sr": "Seminari, novosti iz tima i poslovi u dostavi sa @zlatnacesta. Broj pregleda je iz decembra 2026."
+  }
+ },
+ "jobs": [
+  {
+   "name": {
+    "en": "Delivery courier",
+    "sr": "Dostavljač"
+   },
+   "show": true
+  },
+  {
+   "name": {
+    "en": "Heavy truck driver",
+    "sr": "Vozač kamiona"
+   },
+   "show": true
+  },
+  {
+   "name": {
+    "en": "Car mechanic",
+    "sr": "Automehaničar"
+   },
+   "show": true
+  },
+  {
+   "name": {
+    "en": "Housekeeping",
+    "sr": "Održavanje i čišćenje"
+   },
+   "show": true
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "How and when am I paid?",
+    "sr": "Kako i kada mi stiže isplata?"
+   },
+   "a": {
+    "en": "Ask for the payout day, any commission, and what is deducted, so you know the amount that reaches you.",
+    "sr": "Pitaj za dan isplate, proviziju i odbitke, da znaš koliko ti zaista ostaje."
+   }
+  },
+  {
+   "q": {
+    "en": "What contract will I sign?",
+    "sr": "Koji ugovor potpisujem?"
+   },
+   "a": {
+    "en": "Ask which type it is, and what it means for tax, health insurance and time off.",
+    "sr": "Pitaj koja je vrsta ugovora i šta znači za porez, zdravstveno osiguranje i odmor."
+   }
+  },
+  {
+   "q": {
+    "en": "Which documents do I need?",
+    "sr": "Koja dokumenta su mi potrebna?"
+   },
+   "a": {
+    "en": "Licence, vehicle and document needs differ by job and city. Ask for the full list for yours.",
+    "sr": "Uslovi za dozvolu, vozilo i dokumenta zavise od posla i grada. Traži ceo spisak za svoj posao."
+   }
+  },
+  {
+   "q": {
+    "en": "I'm coming from abroad. What changes?",
+    "sr": "Dolazim iz inostranstva. Šta je drugačije?"
+   },
+   "a": {
+    "en": "Ask which work and residence permits you need, who applies for them, and get any cost in writing before you pay.",
+    "sr": "Pitaj koje dozvole za rad i boravak su ti potrebne i ko ih podnosi, i traži svaki trošak napismeno pre plaćanja."
+   }
+  }
+ ],
+ "reels": [
+  {
+   "url": "https://www.instagram.com/reel/DfsPsZftAqW/",
+   "views": "886K",
+   "title": {
+    "en": "Next stop: New Delhi",
+    "sr": "Sledeća stanica: Nju Delhi"
+   },
+   "cover": "",
+   "show": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgH6ijHIZaj/",
+   "views": "713K",
+   "title": {
+    "en": "Recruitment seminar in Coimbatore",
+    "sr": "Seminar za zapošljavanje u Koimbatoru"
+   },
+   "cover": "",
+   "show": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/DguI_omquvo/",
+   "views": "661K",
+   "title": {
+    "en": "See you in Thrissur",
+    "sr": "Vidimo se u Trisuru"
+   },
+   "cover": "",
+   "show": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfuBAhVNN8R/",
+   "views": "579K",
+   "title": {
+    "en": "We are coming to Rohtak, Haryana",
+    "sr": "Dolazimo u Rohtak, Harijana"
+   },
+   "cover": "",
+   "show": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/DclXX09tGau/",
+   "views": "406K",
+   "title": {
+    "en": "Seminar completed in Kochi",
+    "sr": "Završen seminar u Kočiju"
+   },
+   "cover": "",
+   "show": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dfp668INnOC/",
+   "views": "370K",
+   "title": {
+    "en": "Delivery rider jobs in Serbia",
+    "sr": "Poslovi dostavljača u Srbiji"
+   },
+   "cover": "",
+   "show": true
+  }
+ ]
+}
